@@ -20,10 +20,10 @@ The old site used server features that a static site can't run. They now work li
 
 | Feature on the old site | On the static site |
 | --- | --- |
-| Contact forms (Contact Form 7) | Clicking **Send** opens the visitor's email app with a message to ranjeet@kkshatriya.in, filled in with what they typed. |
+| Contact forms (Contact Form 7) | Clicking **Send** opens the visitor's email app with a message to ranjit@beywise.in, filled in with what they typed. |
 | Search box | Opens a Google search limited to kkshatriya.in. |
 | Blog comments and product reviews | The form is replaced by a "Comments are closed" note. Existing comments still show. |
-| Shop "Add to cart", cart, checkout, my account | "Add to cart" takes the visitor to the Contact page to enquire. Links to cart, checkout and my account go to the Shop page. No online payment. |
+| Shop "Add to cart", cart, checkout, my account | Cart, Checkout and My account are removed from the menu. "Add to cart" buttons are now "Order Now" and go to the Contact page, which shows the phone number, email and a location map. No online payment. |
 | WordPress.com stats tracking | Removed. |
 
 One small script fix: `wp-content/themes/fitness-hub/assets/js/fitness-hub-custom.js` now starts
