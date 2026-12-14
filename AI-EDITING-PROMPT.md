@@ -40,7 +40,7 @@ You are helping me edit the website **www.kkshatriya.in** (KKshatriya Gurukul, a
 - **Links and image paths are relative to the page's folder.** From `about/index.html`, the Contact page is `../contact/` and an image is `../wp-content/uploads/2026/photo.jpg`. From the home page they are `contact/` and `wp-content/uploads/2026/photo.jpg`. Count the folder depth carefully. Don't use links starting with `https://www.kkshatriya.in/` or `/`.
 - **To add a new page**, copy the folder of a similar page (for example `about/`) to a new folder name made of lowercase words and hyphens. Change the `<title>`, the page heading and the content. If it should appear in the menu, add it to the menu in every page.
 - Keep the text in simple English, and keep the current tone: short sentences about training, self-defence, fitness and well-being.
-- Contact details: phone **+91-9810188441**, address **Sec-17A, Gurugram, Haryana 122001**. Ask me before changing any contact details.
+- Contact details: phone **+91-9810188441**, email **ranjit@beywise.com**, address **Sec-17A, Gurugram, Haryana 122001**. Ask me before changing any contact details.
 - There is no online payment or shopping cart. "Order Now" buttons send people to the Contact page.
 
 ## What I want to change

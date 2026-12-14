@@ -8,7 +8,7 @@
  *   - Shop "Add to cart" / cart      -> send the visitor to the Contact page to enquire
  */
 (function () {
-  var CONTACT_EMAIL = "ranjit@beywise.in";
+  var CONTACT_EMAIL = "ranjit@beywise.com";
   var SITE_DOMAIN = "kkshatriya.in";
 
   var me = document.currentScript || document.querySelector('script[src*="static-site.js"]');

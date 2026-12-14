@@ -20,7 +20,7 @@ The old site used server features that a static site can't run. They now work li
 
 | Feature on the old site | On the static site |
 | --- | --- |
-| Contact forms (Contact Form 7) | Clicking **Send** opens the visitor's email app with a message to ranjit@beywise.in, filled in with what they typed. |
+| Contact forms (Contact Form 7) | Clicking **Send** opens the visitor's email app with a message to ranjit@beywise.com, filled in with what they typed. |
 | Search box | Opens a Google search limited to kkshatriya.in. |
 | Blog comments and product reviews | The form is replaced by a "Comments are closed" note. Existing comments still show. |
 | Shop "Add to cart", cart, checkout, my account | Cart, Checkout and My account are removed from the menu. "Add to cart" buttons are now "Order Now" and go to the Contact page, which shows the phone number, email and a location map. No online payment. |
