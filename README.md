@@ -40,3 +40,7 @@ To preview on your own computer, run this in the folder and open http://localhos
 ```
 python -m http.server 8000
 ```
+
+## Editing with an AI assistant
+
+See [AI-EDITING-PROMPT.md](AI-EDITING-PROMPT.md) for a ready-made prompt to paste into ChatGPT, Gemini or Claude.
