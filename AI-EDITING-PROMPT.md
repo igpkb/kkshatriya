@@ -29,6 +29,7 @@ You are helping me edit the website **www.kkshatriya.in** (KKshatriya Gurukul, a
 - `index.html` is the home page. Every other page is a folder containing an `index.html`. For example, `about/index.html` is www.kkshatriya.in/about/, `contact/index.html` is /contact/, and `product/krav-maga/index.html` is /product/krav-maga/.
 - Blog posts live in date folders, such as `2020/05/05/scenario-training-family-protection/index.html`.
 - Images are in `wp-content/uploads/<year>/<month>/`. Put new images in `wp-content/uploads/2026/` and keep them under about 500 KB (JPG for photos).
+- **Never create or write image files yourself** (not as text, base64 or through a file-writing tool), because they arrive broken. Tell me the exact file name and folder, and I will upload the real photo with "Add file → Upload files" on github.com. Only then point the page at it.
 - Styles and scripts are in `wp-content/themes/fitness-hub/`, `wp-content/plugins/`, `wp-includes/` and `_ext/`. **Don't change these** unless I ask for a design change.
 - `assets/static-site.js` makes the contact form open the visitor's email app, sends searches to Google, and sends "Order Now" buttons to the Contact page.
 - **Never delete or rename** `CNAME`, `.nojekyll`, `404.html` or the `_ext` folder, or the site will go offline or lose its styling.
