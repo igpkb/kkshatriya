@@ -1,0 +1,96 @@
+/* KKshatriya premium homepage refresh — scoped to the homepage */
+body.home { background:#0b0c0f; }
+body.home .top-header { background:#101216; color:#d5d5d5; border-bottom:1px solid rgba(255,255,255,.08); }
+body.home .top-header a, body.home .top-header .icon-desc { color:#d5d5d5; }
+body.home #navbar, body.home .navbar.at-navbar { background:#111318; border:0; box-shadow:0 8px 28px rgba(0,0,0,.18); }
+body.home #navbar .navbar-nav>li>a { color:#f4f4f4; font-weight:600; letter-spacing:.02em; }
+body.home #navbar .navbar-nav>li>a:hover, body.home #navbar .navbar-nav>.active>a { color:#d7b77b; background:transparent; }
+body.home #navbar .featured-button { background:#c6a36a; border-color:#c6a36a; color:#101010; border-radius:3px; font-weight:700; }
+body.home #navbar .navbar-toggle { border-color:#c6a36a; }
+body.home #navbar .navbar-toggle .fa { color:#fff; }
+body.home .site-footer { background:#101216; color:#c7c7c7; border-top:1px solid rgba(255,255,255,.08); }
+body.home .site-footer h3, body.home .site-footer a { color:#f4f4f4; }
+#kk-home { --kk-gold:#c6a36a; --kk-ink:#0b0c0f; --kk-panel:#15181e; --kk-muted:#aeb4bd; color:#f4f4f4; background:#0b0c0f; font-family:'Open Sans',Arial,sans-serif; }
+#kk-home * { box-sizing:border-box; }
+#kk-home a { text-decoration:none; }
+#kk-home .kk-container { width:min(1160px, calc(100% - 40px)); margin:0 auto; }
+#kk-home .kk-eyebrow { color:var(--kk-gold); text-transform:uppercase; letter-spacing:.18em; font-size:11px; font-weight:800; margin:0 0 16px; }
+#kk-home h1,#kk-home h2,#kk-home h3 { color:#fff; font-family:'Montserrat','Open Sans',Arial,sans-serif; line-height:1.15; }
+#kk-home h1 { font-size:clamp(38px,5.2vw,66px); font-weight:800; margin:0 0 20px; letter-spacing:-.035em; }
+#kk-home h2 { font-size:clamp(28px,3.4vw,42px); font-weight:750; margin:0 0 16px; letter-spacing:-.025em; }
+#kk-home h3 { font-size:20px; font-weight:700; margin:0 0 10px; }
+#kk-home p { color:var(--kk-muted); font-size:15px; line-height:1.8; margin:0 0 16px; }
+#kk-home .kk-btn { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:13px 22px; border:1px solid var(--kk-gold); background:var(--kk-gold); color:#111318; font-size:12px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; border-radius:3px; transition:.2s ease; }
+#kk-home .kk-btn:hover { background:#e0c28e; border-color:#e0c28e; color:#111; transform:translateY(-2px); }
+#kk-home .kk-btn.kk-outline { background:transparent; color:#fff; border-color:rgba(255,255,255,.35); }
+#kk-home .kk-btn.kk-outline:hover { border-color:var(--kk-gold); color:var(--kk-gold); }
+#kk-home .kk-hero { position:relative; overflow:hidden; padding:82px 0 76px; background:radial-gradient(circle at 75% 25%,rgba(198,163,106,.16),transparent 28%),linear-gradient(115deg,#0b0c0f 0%,#141820 62%,#0b0c0f 100%); }
+#kk-home .kk-hero-grid { display:grid; grid-template-columns:1.12fr .88fr; gap:54px; align-items:center; }
+#kk-home .kk-hero-copy { max-width:690px; }
+#kk-home .kk-hero-copy .kk-lead { color:#d0d3d8; font-size:18px; line-height:1.75; max-width:610px; margin-bottom:28px; }
+#kk-home .kk-hero-actions { display:flex; flex-wrap:wrap; gap:12px; }
+#kk-home .kk-hero-photo { position:relative; max-width:410px; justify-self:end; }
+#kk-home .kk-hero-photo:before { content:""; position:absolute; inset:18px -18px -18px 18px; border:1px solid rgba(198,163,106,.65); border-radius:4px; }
+#kk-home .kk-hero-photo img { position:relative; display:block; width:100%; max-height:510px; object-fit:cover; object-position:top center; border-radius:4px; filter:contrast(1.03); }
+#kk-home .kk-proof { background:#15181e; border-top:1px solid rgba(255,255,255,.06); border-bottom:1px solid rgba(255,255,255,.06); }
+#kk-home .kk-proof-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; padding:22px 0; }
+#kk-home .kk-proof-item { text-align:center; color:#e8e8e8; font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+#kk-home .kk-proof-item strong { display:block; color:var(--kk-gold); font-size:21px; margin-bottom:4px; letter-spacing:0; }
+#kk-home .kk-section { padding:82px 0; }
+#kk-home .kk-section.kk-soft { background:#11151b; }
+#kk-home .kk-section-head { max-width:720px; margin:0 auto 38px; text-align:center; }
+#kk-home .kk-section-head p { max-width:650px; margin:0 auto; }
+#kk-home .kk-about-grid { display:grid; grid-template-columns:.8fr 1.2fr; gap:54px; align-items:center; }
+#kk-home .kk-about-photo img { width:100%; max-width:390px; display:block; border-radius:4px; border:1px solid rgba(198,163,106,.5); }
+#kk-home .kk-checks { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px 22px; margin:22px 0 28px; }
+#kk-home .kk-checks span { color:#e8e8e8; font-size:14px; }
+#kk-home .kk-checks span:before { content:"✓"; color:var(--kk-gold); font-weight:900; margin-right:9px; }
+#kk-home .kk-cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px; }
+#kk-home .kk-card { overflow:hidden; background:var(--kk-panel); border:1px solid rgba(255,255,255,.08); border-radius:5px; transition:transform .2s ease,border-color .2s ease; }
+#kk-home .kk-card:hover { transform:translateY(-5px); border-color:rgba(198,163,106,.55); }
+#kk-home .kk-card img { display:block; width:100%; height:218px; object-fit:cover; }
+#kk-home .kk-card-body { padding:22px; }
+#kk-home .kk-card-body p { font-size:14px; min-height:76px; }
+#kk-home .kk-card-link { color:var(--kk-gold); font-size:11px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
+#kk-home .kk-card-link:hover { color:#f0d7aa; }
+#kk-home .kk-yoga-grid { display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:center; }
+#kk-home .kk-yoga-images { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+#kk-home .kk-yoga-images img { width:100%; height:220px; object-fit:cover; border-radius:4px; }
+#kk-home .kk-yoga-images img:first-child { grid-column:span 2; height:270px; }
+#kk-home .kk-gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+#kk-home .kk-gallery img { display:block; width:100%; height:210px; object-fit:cover; border-radius:4px; }
+#kk-home .kk-quote-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+#kk-home .kk-quote { background:#171b22; border:1px solid rgba(255,255,255,.08); border-radius:4px; padding:25px; }
+#kk-home .kk-quote .kk-stars { color:var(--kk-gold); letter-spacing:3px; margin-bottom:12px; }
+#kk-home .kk-quote p { color:#d6d9de; font-size:14px; }
+#kk-home .kk-quote strong { color:#fff; font-size:13px; }
+#kk-home .kk-cta { padding:70px 0; background:linear-gradient(110deg,#1a1e25,#101216); border-top:1px solid rgba(198,163,106,.25); }
+#kk-home .kk-cta-row { display:flex; align-items:center; justify-content:space-between; gap:30px; }
+#kk-home .kk-cta p { margin:0; }
+#kk-home .kk-contact-mini { display:flex; flex-wrap:wrap; gap:22px; margin-top:22px; }
+#kk-home .kk-contact-mini a { color:#f4f4f4; font-size:14px; }
+#kk-home .kk-contact-mini a:hover { color:var(--kk-gold); }
+#kk-home .kk-note { color:#858c96; font-size:11px; margin-top:8px; }
+@media (max-width:900px) {
+  #kk-home .kk-hero-grid,#kk-home .kk-about-grid,#kk-home .kk-yoga-grid { grid-template-columns:1fr; }
+  #kk-home .kk-hero-photo { justify-self:start; max-width:340px; margin:8px auto 0; }
+  #kk-home .kk-cards { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  #kk-home .kk-quote-grid { grid-template-columns:1fr 1fr; }
+  #kk-home .kk-gallery { grid-template-columns:repeat(2,1fr); }
+  #kk-home .kk-cta-row { align-items:flex-start; flex-direction:column; }
+}
+@media (max-width:600px) {
+  #kk-home .kk-container { width:min(100% - 30px,1160px); }
+  #kk-home .kk-hero { padding:58px 0 50px; }
+  #kk-home .kk-hero-grid { gap:34px; }
+  #kk-home .kk-hero-copy .kk-lead { font-size:16px; }
+  #kk-home .kk-proof-grid { grid-template-columns:repeat(2,1fr); gap:18px 10px; }
+  #kk-home .kk-section { padding:58px 0; }
+  #kk-home .kk-cards,#kk-home .kk-quote-grid { grid-template-columns:1fr; }
+  #kk-home .kk-card img { height:225px; }
+  #kk-home .kk-checks { grid-template-columns:1fr; }
+  #kk-home .kk-yoga-images img,#kk-home .kk-yoga-images img:first-child { height:185px; }
+  #kk-home .kk-gallery img { height:155px; }
+  #kk-home .kk-hero-actions .kk-btn { width:100%; }
+  body.home .top-header .info-icon-box { display:inline-block; margin:0 8px 4px 0; }
+}
