@@ -94,3 +94,9 @@ body.home .site-footer h3, body.home .site-footer a { color:#f4f4f4; }
   #kk-home .kk-hero-actions .kk-btn { width:100%; }
   body.home .top-header .info-icon-box { display:inline-block; margin:0 8px 4px 0; }
 }
+
+
+/* Clear pricing cards on the premium homepage refresh */
+#kk-home .kk-price { color:#fff; font-size:32px; line-height:1.2; font-weight:850; margin:12px 0; }
+#kk-home .kk-price span { display:block; color:#aeb4bd; font-size:12px; font-weight:600; letter-spacing:.06em; margin-top:5px; }
+#kk-home .kk-price-cards .kk-card-body p:not(.kk-eyebrow):not(.kk-price) { min-height:0; }
