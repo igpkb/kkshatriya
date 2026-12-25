@@ -25,7 +25,7 @@ body.home .site-footer h3, body.home .site-footer a { color:#f4f4f4; }
 #kk-home .kk-btn.kk-outline { background:transparent; color:#fff; border-color:rgba(255,255,255,.35); }
 #kk-home .kk-btn.kk-outline:hover { border-color:var(--kk-gold); color:var(--kk-gold); }
 #kk-home .kk-hero { position:relative; overflow:hidden; padding:82px 0 76px; background:radial-gradient(circle at 75% 25%,rgba(198,163,106,.16),transparent 28%),linear-gradient(115deg,#0b0c0f 0%,#141820 62%,#0b0c0f 100%); }
-#kk-home .kk-hero-grid { display:grid; grid-template-columns:1.12fr .88fr; gap:54px; align-items:center; }
+#kk-home .kk-hero-grid { display:grid; grid-template-columns:1fr; gap:54px; align-items:center; }
 #kk-home .kk-hero-copy { max-width:690px; }
 #kk-home .kk-hero-copy .kk-lead { color:#d0d3d8; font-size:18px; line-height:1.75; max-width:610px; margin-bottom:28px; }
 #kk-home .kk-hero-actions { display:flex; flex-wrap:wrap; gap:12px; }
